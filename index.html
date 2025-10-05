@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav Bhati - Software Developer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #1e272e;
+      background: linear-gradient(135deg, #5b6ee1 0%, #6b4ea1 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      overflow: hidden;
+      border: 1px solid #dcdde1;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #1e272e 0%, #2f3640 100%);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2.4em;
+      margin-bottom: 10px;
+      letter-spacing: 1.5px;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+      font-size: 0.95em;
+    }
+
+    .contact-info a {
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+
+    .contact-info a:hover {
+      color: #3498db;
+    }
+
+    .content {
+      padding: 40px 35px;
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section h2 {
+      color: #1e272e;
+      border-bottom: 2px solid #5b6ee1;
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+      font-size: 1.7em;
+    }
+
+    .section p, .section ul {
+      margin-bottom: 12px;
+    }
+
+    .project-card {
+      background: #f5f6fa;
+      border-left: 4px solid #5b6ee1;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .project-card h3 {
+      color: #1e272e;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #555;
+      margin-bottom: 12px;
+    }
+
+    .project-link {
+      display: inline-block;
+      padding: 9px 18px;
+      background: #5b6ee1;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.25s ease;
+      margin-right: 8px;
+    }
+
+    .project-link:hover {
+      background: #6b4ea1;
+    }
+
+    .cert-link {
+      color: #5b6ee1;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cert-link:hover {
+      text-decoration: underline;
+    }
+
+    .achievements li {
+      margin-bottom: 10px;
+      padding-left: 25px;
+      position: relative;
+    }
+
+    .achievements li:before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #5b6ee1;
+      font-size: 1.3em;
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 1.9em;
+      }
+      .contact-info {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .content {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>VAIBHAV BHATI</h1>
+    <div class="contact-info">
+      <span>📞 +91 82670 21634</span>
+      <span>|</span>
+      <a href="mailto:vaibhav.24bce10786@vitbhopal.ac.in">✉️ vaibhav.24bce10786@vitbhopal.ac.in</a>
+      <span>|</span>
+      <span>📍 Ashta, Madhya Pradesh, India</span>
+    </div>
+    <div class="contact-info" style="margin-top: 10px;">
+      <a href="https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vaibhav-bhati-68678934b" target="_blank">💼 LinkedIn</a>
+      <span>|</span>
+      <a href="https://github.com/vaibhav24bce10786-a11y" target="_blank">💻 GitHub</a>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section">
+      <h2>Professional Summary</h2>
+      <p>Versatile and adaptable sophomore student with strong foundations in web development and emerging technologies. Quick learner with a proven ability to take ownership, collaborate effectively, and deliver results. Passionate about using technology to solve real-world problems.</p>
+    </div>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p>Currently rocking an <strong>8.5 CGPA</strong> while juggling projects, debugging code, and occasionally losing track of time in a chess match. I love solving problems — whether it’s optimizing algorithms or finding the shortest path to checkmate. Coding keeps me focused, chess keeps me sharp.</p>
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+
+      <div class="project-card">
+        <h3>1. Zentiment</h3>
+        <p>Sentiment analysis app that interprets emotional tone and user sentiment in text data using NLP techniques.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>2. Titanic Data Analysis</h3>
+        <p>Machine learning model that predicts Titanic passenger survival rates using data visualization and classification algorithms.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>3. California Housing Data</h3>
+        <p>Regression-based ML project predicting housing prices in California using statistical and geospatial features.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>4. Personal Portfolio Website</h3>
+        <p>Responsive, fast, and interactive portfolio site built with modern frontend technologies to showcase skills and work.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>5. Simple AI SaaS Platform</h3>
+        <p>AI-integrated SaaS platform providing automated solutions for common business workflows.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>6. AI Coding Assistant</h3>
+        <p>AI-powered tool that generates and optimizes code in real time, helping developers boost productivity.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>7. AI-Generated Frontend from Figma</h3>
+        <p>Automation tool that converts Figma designs into clean, production-ready frontend code.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>8. AI-Powered Figma Project</h3>
+        <p>AI system that designs UI layouts intelligently based on user requirements and visual constraints.</p>
+        <a href="https://github.com/vaibhav24bce10786-a11y" class="project-link" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Certifications</h2>
+      <ul>
+        <li><strong>Vityarthi Java Course</strong> — <a href="https://github.com/vaibhav24bce10786-a11y" class="cert-link" target="_blank">View Certificate</a></li>
+        <li><strong>Vityarthi AI Course</strong> — <a href="https://github.com/vaibhav24bce10786-a11y" class="cert-link" target="_blank">View Certificate</a></li>
+        <li><strong>Vityarthi Python Course</strong> — <a href="https://github.com/vaibhav24bce10786-a11y" class="cert-link" target="_blank">View Certificate</a></li>
+        <li><strong>NPTEL Cloud Computing Course</strong> — <a href="https://github.com/vaibhav24bce10786-a11y" class="cert-link" target="_blank">View Certificate</a></li>
+      </ul>
+    </div>
+
+    <div class="section achievements">
+      <h2>Achievements & Activities</h2>
+      <ul>
+        <li><strong>Hackathon Participant | College Tech Fest 2024</strong><br>Developed an innovative campus management solution.</li>
+        <li><strong>Student Helper</strong><br>Supports peers with academic and technical challenges.</li>
+        <li><strong>Class Representative</strong><br>Acts as bridge between students and faculty, organizing academic events.</li>
+        <li><strong>Chess Excellence</strong><br>Top 0.5% on Lichess — proof that I can see 5 moves ahead both in chess and debugging.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>
